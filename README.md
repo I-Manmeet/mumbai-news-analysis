@@ -50,3 +50,5 @@ The dataset contains:
 - Some spikes in article volume correspond to major events.
 - There is little correlation between news volume and sentiment.
 
+##Team Project by Jaismeen Kaur and Manmeet Kaur
+
